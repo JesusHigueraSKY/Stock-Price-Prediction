@@ -8,7 +8,7 @@ a naive persistence forecast that says tomorrow's close will equal today's.
 baseline** (R² 0.92). With price levels as inputs, almost all the predictive power sits in the
 latest close, and the models add noise rather than signal. That is why the benchmark matters.
 
-| Model (test, Apr 2022 – Apr 2023) | MAE ↓ | RMSE ↓ | R² ↑ |
+| Model (test, Apr 2022 – Apr 2023) | MAE | RMSE | R² |
 |---|---|---|---|
 | **Naive baseline (tomorrow = today)** | **289.0** | **381.9** | **0.919** |
 | Random Forest | 322.8 | 420.1 | 0.902 |
