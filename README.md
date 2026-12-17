@@ -1,4 +1,4 @@
-# Stock Price Prediction: Can ML Beat "Tomorrow = Today"?
+# Stock Price Prediction
 
 Predicting the next-day close of the Dow Jones Industrial Average with Decision Tree and
 Random Forest regressors (scikit-learn), and testing them against the simplest possible benchmark:
@@ -14,7 +14,6 @@ latest close, and the models add noise rather than signal. That is why the bench
 | Random Forest | 322.8 | 420.1 | 0.902 |
 | Decision Tree | 359.4 | 463.3 | 0.880 |
 
-![Test predictions](figures/test_predictions.png)
 
 ## Data and setup
 - Daily Dow Jones data (Open, High, Low, Close, Adj Close, Volume), May 2018 – Apr 2023,
@@ -51,7 +50,3 @@ Example for 13 Sep 2022 (the day of a hot CPI print): the baseline missed the ne
 - A strong naive benchmark is essential: an R² of 0.90 looks impressive until "tomorrow = today" scores 0.92.
 - Tree models cannot extrapolate beyond price levels seen in training, which hurts on trending prices.
 - Next step: predict returns or volatility instead of price levels, and evaluate with walk-forward splits.
-
-## Team
-Built for a machine learning course at Tecnológico de Monterrey with Diego Zermeño Viramontes,
-Luis Alejandro Ruiz Trejo and Ximena González González.
